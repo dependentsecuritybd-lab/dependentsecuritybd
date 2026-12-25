@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Barlow Condensed", system-ui, sans-serif;
+
+  --color-navy-950: #070b10;
+  --color-navy-900: #0d151f;
+  --color-navy-850: #121c29;
+  --color-navy-800: #182536;
+  --color-navy-700: #23344a;
+
+  --color-gold-300: #e7cb7a;
+  --color-gold-400: #d4ae4a;
+  --color-gold-500: #c29932;
+  --color-gold-600: #9f7c23;
+
+  --color-crest-green: #0f7a3d;
+  --color-beret-red: #c92a2f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f6f7f5;
+  color: #0f1722;
+  overflow-x: hidden;
+}
+
+/* Subtle tactical grid pattern for dark sections */
+.bg-tactical-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Clean fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.45s ease-out forwards;
+}
+
+/* Selection color */
+::selection {
+  background-color: #c29932;
+  color: #070b10;
+}

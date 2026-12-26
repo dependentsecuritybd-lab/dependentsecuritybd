@@ -45,7 +45,7 @@ export default function Footer() {
                   ["Our Services", "#services"],
                   ["Training Academy", "#training"],
                   ["Force Divisions", "#divisions"],
-                  ["Photo Gallery", "#gallery"],
+                  ["Media Gallery", "#gallery"],
                   ["Contact HQ", "#contact"],
                 ].map(([label, href]) => (
                   <li key={href}>

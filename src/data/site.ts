@@ -326,6 +326,60 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
   "Team & Parade",
 ];
 
+export interface VideoItem {
+  id: string;
+  src: string;
+  poster: string;
+  title: string;
+  category: string;
+  duration: string;
+  description: string;
+}
+
+export const GALLERY_VIDEOS: VideoItem[] = [
+  {
+    id: "recruit-parade-drill",
+    src: "/videos/recruit-parade-drill.mp4",
+    poster: "/images/video-parade-drill-poster.jpg",
+    title: "Recruit Parade & Drill Commands",
+    category: "Parade & Drill",
+    duration: "0:17",
+    description:
+      "Newly recruited Dependent Force personnel practicing structured attention and stand-at-ease commands on the training ground.",
+  },
+  {
+    id: "recruit-inspection-briefing",
+    src: "/videos/recruit-inspection-briefing.mp4",
+    poster: "/images/video-inspection-poster.jpg",
+    title: "Management & Client Inspection Briefing",
+    category: "Inspection",
+    duration: "1:02",
+    description:
+      "Senior leadership and client representatives inspecting a new recruit batch, reviewing saluting turnout, and briefing duty standards.",
+  },
+];
+
+export interface FeaturedInspectionPhoto {
+  id: string;
+  src: string;
+  title: string;
+  category: string;
+  description: string;
+  alt: string;
+}
+
+export const TRAINING_INSPECTION_PHOTOS: FeaturedInspectionPhoto[] = [
+  {
+    id: "rooftop-squad-lineup",
+    src: "/images/rooftop-squad-lineup.jpg",
+    title: "Uniformed Squad Inspection Lineup",
+    category: "Inspection Photo",
+    description:
+      "Twelve uniformed Dependent Force guards in grey and navy duty dress standing at attention during rooftop turnout inspection.",
+    alt: "Twelve uniformed Dependent Force security guards in grey and navy uniforms standing at attention on a rooftop",
+  },
+];
+
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
     src: "/images/vip-escort-hero.jpg",
@@ -434,5 +488,17 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: "All-Weather Guard Deployment",
     category: "Team & Parade",
     alt: "Six guards in navy and grey uniforms wearing tactical jackets",
+  },
+  {
+    src: "/images/recruit-drill-briefing.jpg",
+    title: "Recruit Squad Drill Briefing",
+    category: "Team & Parade",
+    alt: "Dependent Force instructor briefing newly recruited guards lined up on the outdoor training turf",
+  },
+  {
+    src: "/images/recruit-formation-turf.jpg",
+    title: "New Recruit Formation Training",
+    category: "Team & Parade",
+    alt: "Uniformed instructor inspecting a formation of new recruits wearing Dependent Force caps",
   },
 ];
